@@ -1,0 +1,137 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY + FOND */
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+  min-height: 100vh;
+
+  /* Bannière de la page principale */
+  background: url('background.png') no-repeat center center;
+  background-size: cover;
+
+  position: relative;
+}
+
+/* Voile cristal pour homogénéiser le texte et lisibilité */
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255,255,255,0.1); /* voile cristal léger */
+  backdrop-filter: blur(5px);         /* effet cristal léger */
+  z-index: 0;
+}
+
+/* BOUTON RETOUR */
+.return-btn-container {
+  text-align: center;
+  margin: 20px;
+  position: relative; /* pour qu’il soit devant le voile */
+  z-index: 2;
+}
+
+.return-btn-container .vote-btn {
+  background: rgba(0,0,0,0.7);
+  color: white;
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 2;
+}
+
+.return-btn-container .vote-btn:hover {
+  background: black;
+  transform: translateY(-2px);
+}
+
+/* HERO / VOTE */
+.vote-hero {
+  text-align: center;
+  padding: 100px 20px;
+  max-width: 900px;
+  margin: 40px auto;
+  position: relative;
+  z-index: 1;
+
+  background: rgba(255, 255, 255, 0.1); /* voile cristal sur le hero */
+  backdrop-filter: blur(8px);           /* effet cristal / flou */
+  border-radius: 30px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+.hero-title {
+  font-size: 3rem;
+  letter-spacing: 2px;
+  background: linear-gradient(90deg, rgba(255,255,255,0.9), rgba(255,255,255,0.5));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-subtitle {
+  font-size: 1.3rem;
+  opacity: 0.85;
+  margin-top: 15px;
+}
+
+/* GRILLE DE LUNETTES */
+.glasses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  padding: 40px;
+  position: relative;
+  z-index: 1;
+}
+
+.glass-card {
+  background: rgba(255,255,255,0.25);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  position: relative;
+  z-index: 1;
+}
+
+.glass-card img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.glass-card h3 {
+  margin: 15px 0;
+  letter-spacing: 1px;
+}
+
+/* BOUTON VOTE */
+.vote-btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 12px 25px;
+  border-radius: 30px;
+  background: rgba(0,0,0,0.8);
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 2;
+}
+
+.vote-btn:hover {
+  background: black;
+  transform: translateY(-2px);
+}
